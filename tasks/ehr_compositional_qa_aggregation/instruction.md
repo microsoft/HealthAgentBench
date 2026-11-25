@@ -6,7 +6,7 @@ to answer each question and write all answers to `/workspace/submission.json`.
 
 ## Question type: aggregation
 
-Every question asks for an aggregate over the ICU stay, such as the maximum stage, maximum score, or average dose reached during the stay.
+Every question asks for an aggregate, such as a maximum stage, maximum score, or average dose.
 
 ## What you have
 

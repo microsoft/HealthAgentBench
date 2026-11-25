@@ -19,7 +19,7 @@ results/
 .tmp/
 
 # Per-task gold is derived in-container at run time from the downloaded report
-# (see scripts/ct_abnormality/gold_derivation.py) and written here by the
+# (see tasks/ct_abnormality_*/environment/gold_derivation.py) and written here by the
 # bootstrap. It is never committed — the answer key / report text stay out of git.
 tasks/ct_abnormality_*/tests/gold.json
 tasks/ehr_event_modelling_*/tests/test_labels.csv

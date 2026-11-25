@@ -15,8 +15,6 @@ keys, raw source, source-review notes, and labels are excluded. The verifier run
 separately without network access. Both prompts use the same full-audit oracle,
 with no hidden family selector.
 
-See the [shared authoring documentation](../../scripts/ehr_data_quality/README.md)
-for data attribution, regeneration, shortcut defenses, validation, and limitations.
 The [artifact manifest](authoring/manifest.json) pins data and label checksums;
 [source-review notes](authoring/source-review.csv) retain the adjudicated evidence.
 Version 1 scores should not be compared directly with version 2.

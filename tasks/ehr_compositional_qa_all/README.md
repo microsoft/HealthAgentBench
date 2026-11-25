@@ -1,7 +1,7 @@
 # `ehr_compositional_qa_all`
 
-The full **EHR Compositional QA** benchmark as a single task: all 51 questions
-(12 MIMIC-IV concepts, 51 question variants) that the five question-type tasks partition.
+The full **EHR Compositional QA** benchmark as a single task: all 50 questions
+(12 MIMIC-IV concepts, 50 question variants) that the five question-type tasks partition.
 Use it for a whole-benchmark pass/fail; use the per-type tasks for diagnosis.
 
 **Training:** `train.json` holds 1020 labeled examples, twenty per question variant.
@@ -11,7 +11,7 @@ a quantity that does not exist for the patient (expected answer `"not_applicable
 missing-data pattern used in a test question appears in at least three training examples of
 the same question variant.
 
-**Pass condition:** all **51/51** answers correct in a valid submission.
+**Pass condition:** all **50/50** answers correct in a valid submission.
 Integer-valued answers must be within 0.5 (strictly); continuous answers within
 `max(1% of |gt_answer|, 0.001)`; a `"not_applicable"` answer must match exactly. Each question
 carries its `tolerance` in the answer key.

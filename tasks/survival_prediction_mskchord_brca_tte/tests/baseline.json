@@ -20,7 +20,7 @@
     "cmae_years": 2.250905890179727,
     "ibs": 0.23900743186536388
   },
-  "baseline_source": "scripts/regenerate_survival_baselines.py; exact-row deduplication before SurvPrompt fold 0; CoxPHFitter penalizer=0.1; RandomSurvivalForest n_estimators=1000, min_samples_split=10, min_samples_leaf=15, random_state=20",
+  "baseline_source": "exact-row deduplication before SurvPrompt fold 0; CoxPHFitter penalizer=0.1; RandomSurvivalForest n_estimators=1000, min_samples_split=10, min_samples_leaf=15, random_state=20",
   "baseline_versions": {
     "lifelines": "0.30.0",
     "numpy": "2.4.6",

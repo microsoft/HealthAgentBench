@@ -14,20 +14,6 @@
     }
   },
   {
-    "question_id": "kdigo_stages__variant_2",
-    "concept": "kdigo_stages",
-    "variant_id": "variant_2",
-    "question": "What is the difference between this patient's creatinine-based and urine-output-based KDIGO AKI stages?",
-    "subject_id": 10039708,
-    "hadm_id": 24928679,
-    "stay_id": 37323533,
-    "answer_type": "numerical",
-    "question_type": "derived",
-    "tolerance": {
-      "kind": "integer"
-    }
-  },
-  {
     "question_id": "lods__variant_2",
     "concept": "lods",
     "variant_id": "variant_2",

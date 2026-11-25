@@ -143,26 +143,12 @@
     "question_id": "kdigo_stages__variant_1",
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10007795,
     "hadm_id": 28477357,
     "stay_id": 31921355,
     "answer_type": "numerical",
     "question_type": "aggregation",
-    "tolerance": {
-      "kind": "integer"
-    }
-  },
-  {
-    "question_id": "kdigo_stages__variant_2",
-    "concept": "kdigo_stages",
-    "variant_id": "variant_2",
-    "question": "What is the difference between this patient's creatinine-based and urine-output-based KDIGO AKI stages?",
-    "subject_id": 10039708,
-    "hadm_id": 24928679,
-    "stay_id": 37323533,
-    "answer_type": "numerical",
-    "question_type": "derived",
     "tolerance": {
       "kind": "integer"
     }
