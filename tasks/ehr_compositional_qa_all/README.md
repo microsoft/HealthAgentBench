@@ -45,14 +45,6 @@ key into main. The verifier has no internet access and no shared task-data volum
 Verifier metrics omit expected answer values so shared logs do not disclose gold
 labels.
 
-## AKI/KDIGO label provenance
-
 AKI/KDIGO labels use the corrected creatinine rule from
-[MIT-LCP/mimic-code commit e3e0310](https://github.com/MIT-LCP/mimic-code/tree/e3e0310d9ad49dfba7947f630a55e4c7fdfa68f2),
-including the stage-3 correction in MIT-LCP/mimic-code#2016. Regeneration on
-MIMIC-IV-demo v2.2 changes the test answer for `kdigo_stages__variant_2`
-(stay 37323533) from 1 to 3 and two shared training labels for stay 33083787:
-`aki` variant 2 from 0 to 2, and variant 4 from 0 to 1. The other 144
-AKI/KDIGO labels are unchanged. Existing question-specific time windows and
-the missing-urine-output convention are preserved. These are implementation-based
-labels; the correction does not exclude ESRD/dialysis patients.
+[MIT-LCP/mimic-code e3e0310](https://github.com/MIT-LCP/mimic-code/tree/e3e0310d9ad49dfba7947f630a55e4c7fdfa68f2),
+with the existing question-specific time windows and missing-urine-output convention.

@@ -18,6 +18,10 @@
     "icu/chartevents.csv.gz": "90f096ad3db847ed1aaec073f8d86053c51fea7b616d3b046410e030f083d560",
     "icu/d_items.csv.gz": "1690467a822345226a041c1149237c418aa60098c6b699fb4cef64d73588a01f"
   },
+  "config_sha256": "29b5928be770b043f1cf4faf51a72ab57329abc36b5c4a435f7ff1f2af6488cb",
+  "generator_sha256": "a96cd56ecf8151c4951206b314a31423afe490a0d3a7943bcb292df63dffb1a7",
+  "entrypoint_sha256": "6143a74f516a8cfdc5857fa9e676feb4ccb70b83c7348f88a775b8e41d6617d5",
+  "review_rules_sha256": "d7465a752d8ae8cf963e3655420729675e66b8ad3ebb4b262865d8f0179d059b",
   "python": "3.12.3",
   "pandas": "2.2.2",
   "numpy": "1.26.4",
