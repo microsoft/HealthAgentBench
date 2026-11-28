@@ -1,6 +1,6 @@
 # EHR compositional QA and documentation issue review
 
-Status: task edits validated; fresh model reruns pending. This is not a completed evaluation report.
+Status: 30/36 fresh scored evaluations completed; Sonnet-5.5 quota-blocked. Trajectory review is pending. Results below are preliminary.
 
 ## Changes
 
@@ -41,4 +41,16 @@ Two initial sanity jobs were cancelled during Docker build before agent executio
 
 ## Fresh reruns
 
-Pending. Results and trajectory-review findings will be added before requesting final PR review.
+Five models completed all six tasks. Sonnet-5.5 encountered `ApiRateLimitError` reporting the organization monthly spend limit, including after infrastructure/quota retry rounds. These interrupted attempts are excluded from scored outcomes. No replacement account or paid fallback was used.
+
+| Model | Original CQA passes | Fresh CQA passes | Original suite passes | Suite with fresh CQA outcomes |
+|---|---:|---:|---:|---:|
+| Codex GPT-5.6-sol | 0/6 | 0/6 | 26/75 | 26/75 |
+| Codex GPT-6 Astra | 2/6 | 5/6 | 38/75 | 41/75 |
+| Codex GPT-6-sol | 0/6 | 1/6 | 31/75 | 32/75 |
+| Claude Code Opus 5 | 3/6 | 1/6 | 24/75 | 22/75 |
+| Claude Code Opus 5.5 | 6/6 | 5/6 | 43/75 | 42/75 |
+| Claude Code Sonnet 5.5 | 5/6 | Pending (quota) | 38/75 | Pending |
+
+These are preliminary verifier outcomes, not yet trajectory-audited. The suite comparison holds the other 69 original outcomes fixed; it is not a fresh 75-task run. Per-task results are in `cqa-issue-results-20261125.json`. Completed scored failures have been preserved. Sonnet completion and the trajectory audit remain necessary before final review.
+
