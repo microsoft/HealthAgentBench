@@ -10,6 +10,16 @@
     }
   },
   {
+    "question_id": "kdigo_stages__variant_2",
+    "gt_answer": 3.0,
+    "answer_type": "numerical",
+    "concept": "kdigo_stages",
+    "question_type": "derived",
+    "tolerance": {
+      "kind": "integer"
+    }
+  },
+  {
     "question_id": "lods__variant_2",
     "gt_answer": 2.0,
     "answer_type": "numerical",

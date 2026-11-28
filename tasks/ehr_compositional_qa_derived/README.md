@@ -1,8 +1,8 @@
 # `ehr_compositional_qa_derived`
 
 One of five tasks in HealthAgentBench's **EHR Compositional QA** category, partitioned
-by question type. This task holds the **6 `derived` questions**: sums and signed differences of component values.
-Concepts covered: apsiii, lods, meld, sapsii, sofa.
+by question type. This task holds the **7 `derived` questions**: sums and signed differences of component values.
+Concepts covered: apsiii, kdigo_stages, lods, meld, sapsii, sofa.
 
 **Training:** `train.json` holds 1020 labeled examples, twenty per question variant for all 51 training variants in the benchmark (shared across the six compositional-QA tasks).
 Test patients never appear in `train.json` (patient-disjoint split). Questions can involve
@@ -11,7 +11,7 @@ a quantity that does not exist for the patient (expected answer `"not_applicable
 missing-data pattern used in a test question appears in at least three training examples of
 the same question variant.
 
-**Pass condition:** all **6/6** answers correct in a valid submission.
+**Pass condition:** all **7/7** answers correct in a valid submission.
 Integer-valued answers must be within 0.5 (strictly); continuous answers within
 `max(1% of |gt_answer|, 0.001)`; a `"not_applicable"` answer must match exactly. Each question
 carries its `tolerance` in the answer key.

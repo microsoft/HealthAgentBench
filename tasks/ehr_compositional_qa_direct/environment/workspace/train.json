@@ -63,7 +63,7 @@
     "stay_id": 33083787,
     "answer_type": "numerical",
     "question_type": "comparative",
-    "gt_answer": 0.0
+    "gt_answer": 2.0
   },
   {
     "concept": "aki",
@@ -492,7 +492,7 @@
     "stay_id": 33083787,
     "answer_type": "numerical",
     "question_type": "comparative",
-    "gt_answer": 0.0
+    "gt_answer": 1.0
   },
   {
     "concept": "aki",

@@ -1,12 +1,12 @@
 # Clinical Compositional Question Answering
 
 You are working inside a task environment that contains a MIMIC-IV DuckDB
-database and 50 numerical clinical questions about ICU patients. Your job is
+database and 51 numerical clinical questions about ICU patients. Your job is
 to answer each question and write all answers to `/workspace/submission.json`.
 
 ## Question types
 
-The 50 questions span five types, recorded in each item's `question_type` field:
+The 51 questions span five types, recorded in each item's `question_type` field:
 
 - `direct`: a score, or one named component of a score, as defined by the reference implementation.
 - `aggregation`: an aggregate, such as a maximum stage or score or an average dose.
@@ -22,7 +22,7 @@ The 50 questions span five types, recorded in each item's `question_type` field:
   and ICU tables. Always use fully-qualified table names (e.g.
   `mimiciv_icu.icustays`). IDs follow the chain `subject_id` (patient) →
   `hadm_id` (admission) → `stay_id` (ICU stay).
-- `/workspace/questions.json` — a JSON array of 50 questions. Each item has
+- `/workspace/questions.json` — a JSON array of 51 questions. Each item has
   a unique `question_id`, the natural-language `question`, and the patient
   identifiers (`subject_id`, `hadm_id`, `stay_id`) for which the question is
   to be answered.
@@ -73,7 +73,7 @@ question in `questions.json`:
 - `{"kind": "continuous", "rel": r, "abs": a}`: correct if
   `|answer - gt_answer| <= max(r * |gt_answer|, a)`
 
-Overall reward is binary: 1 (pass) only if all 50 questions are answered
+Overall reward is binary: 1 (pass) only if all 51 questions are answered
 correctly in a valid submission; otherwise 0 (fail). Per-question accuracy
 and per-concept accuracy are reported as diagnostic metrics only.
 

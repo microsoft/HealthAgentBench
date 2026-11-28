@@ -5,7 +5,7 @@ artifacts = ["/workspace/submission.json"]
 benchmark = "ehr_compositional_qa"
 mode = "with_train"
 question_set = "derived"
-question_count = 6
+question_count = 7
 training_examples = 1020
 submission_path = "/workspace/submission.json"
 
