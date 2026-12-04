@@ -11,7 +11,7 @@
   },
   {
     "question_id": "kdigo_stages__variant_2",
-    "gt_answer": 1.0,
+    "gt_answer": 3.0,
     "answer_type": "numerical",
     "concept": "kdigo_stages",
     "question_type": "derived",

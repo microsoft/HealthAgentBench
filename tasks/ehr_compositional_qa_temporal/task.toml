@@ -6,7 +6,7 @@ benchmark = "ehr_compositional_qa"
 mode = "with_train"
 question_set = "temporal"
 question_count = 14
-training_examples = 280
+training_examples = 1020
 submission_path = "/workspace/submission.json"
 
 [verifier]

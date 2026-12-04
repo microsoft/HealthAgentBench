@@ -20,8 +20,7 @@
   Codex's `-c web_search=disabled`. This flag alone is not an egress block
   (an earlier astra run fetched mimic-code SQL over plain HTTPS with it set); the allowlist is what
   stops the model from fetching pages, and the flag removes the hosted search tool on top of it.
-  Verified with `research/agents/egress_probe.py` (only the allowlisted hosts are reachable from
-  the agent container).
+  Verify that only the allowlisted hosts are reachable from the agent container.
 - test labels and bootstrap materials should be separate from the agent main container. The verifier should be in a separate container
 
 ## Trajectory Checks

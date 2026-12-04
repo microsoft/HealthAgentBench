@@ -9,7 +9,7 @@ to answer each question and write all answers to `/workspace/submission.json`.
 The 51 questions span five types, recorded in each item's `question_type` field:
 
 - `direct`: a score, or one named component of a score, as defined by the reference implementation.
-- `aggregation`: an aggregate over the ICU stay, such as a maximum stage or score or an average dose.
+- `aggregation`: an aggregate, such as a maximum stage or score or an average dose.
 - `temporal`: a value anchored to a time window or time point (first 24 hours, ICU admission, time of suspected infection). "How many hours after ICU admission" questions expect a signed number of hours.
 - `derived`: a sum of named sub-scores, or a signed difference between two quantities (first minus second, not absolute).
 - `comparative`: by how many units a value exceeds a stated threshold. When it does not exceed the threshold, the expected answer is 0, never negative.

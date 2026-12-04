@@ -63,7 +63,7 @@
     "stay_id": 33083787,
     "answer_type": "numerical",
     "question_type": "comparative",
-    "gt_answer": 0.0
+    "gt_answer": 2.0
   },
   {
     "concept": "aki",
@@ -492,7 +492,7 @@
     "stay_id": 33083787,
     "answer_type": "numerical",
     "question_type": "comparative",
-    "gt_answer": 0.0
+    "gt_answer": 1.0
   },
   {
     "concept": "aki",
@@ -2202,7 +2202,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10026406,
     "hadm_id": 25260176,
     "stay_id": 30864406,
@@ -2213,7 +2213,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10022041,
     "hadm_id": 28909879,
     "stay_id": 30913302,
@@ -2224,7 +2224,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10018328,
     "hadm_id": 23786647,
     "stay_id": 31269608,
@@ -2235,7 +2235,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10038933,
     "hadm_id": 25129047,
     "stay_id": 32166508,
@@ -2246,7 +2246,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10024043,
     "hadm_id": 24717014,
     "stay_id": 32374504,
@@ -2257,7 +2257,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10019917,
     "hadm_id": 22585261,
     "stay_id": 34324099,
@@ -2268,7 +2268,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10037861,
     "hadm_id": 24540843,
     "stay_id": 34531557,
@@ -2279,7 +2279,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10003400,
     "hadm_id": 23559586,
     "stay_id": 34577403,
@@ -2290,7 +2290,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10005348,
     "hadm_id": 25239799,
     "stay_id": 34629895,
@@ -2301,7 +2301,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10004720,
     "hadm_id": 22081550,
     "stay_id": 35009126,
@@ -2312,7 +2312,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10002930,
     "hadm_id": 25922998,
     "stay_id": 35629889,
@@ -2323,7 +2323,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10013049,
     "hadm_id": 22675517,
     "stay_id": 35679826,
@@ -2334,7 +2334,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10002495,
     "hadm_id": 24982426,
     "stay_id": 36753294,
@@ -2345,7 +2345,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10017492,
     "hadm_id": 27417763,
     "stay_id": 36871784,
@@ -2356,7 +2356,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10015272,
     "hadm_id": 27993466,
     "stay_id": 37267577,
@@ -2367,7 +2367,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10014354,
     "hadm_id": 27487226,
     "stay_id": 38017367,
@@ -2378,7 +2378,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10003400,
     "hadm_id": 23559586,
     "stay_id": 38383343,
@@ -2389,7 +2389,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10020306,
     "hadm_id": 23052851,
     "stay_id": 38540883,
@@ -2400,7 +2400,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10021938,
     "hadm_id": 23112364,
     "stay_id": 39492446,
@@ -2411,7 +2411,7 @@
   {
     "concept": "kdigo_stages",
     "variant_id": "variant_1",
-    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient during their ICU stay?",
+    "question": "What is the maximum KDIGO AKI stage based on creatinine criteria for this patient?",
     "subject_id": 10014354,
     "hadm_id": 29600294,
     "stay_id": 39864867,

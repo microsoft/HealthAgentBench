@@ -44,3 +44,7 @@ that container after the agent finishes. It never uploads `/tests` or the answer
 key into main. The verifier has no internet access and no shared task-data volume.
 Verifier metrics omit expected answer values so shared logs do not disclose gold
 labels.
+
+AKI/KDIGO labels use the corrected creatinine rule from
+[MIT-LCP/mimic-code e3e0310](https://github.com/MIT-LCP/mimic-code/tree/e3e0310d9ad49dfba7947f630a55e4c7fdfa68f2),
+with the existing question-specific time windows and missing-urine-output convention.
